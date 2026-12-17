@@ -1,5 +1,3 @@
-# Macrodroid-Automation
-Claude and Joe AutoProduction
 # Inventaire matériel et logiciel
 
 > Note de sécurité : aucun identifiant sensible (IMEI, EID, clés, mots de passe) n'est consigné ici.
